@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Online Heatwave Advisory Subscription</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Citizen Contact Details</legend>
+            <p>
+                <label for="citizen-name">Full Name:</label><br>
+                <input type="text" id="citizen-name" name="citizen_name" required>
+            </p>
+            <p>
+                <label for="citizen-email">Email Address:</label><br>
+                <input type="email" id="citizen-email" name="citizen_email" required>
+            </p>
+            <p>
+                <label for="citizen-phone">Mobile Number:</label><br>
+                <input type="tel" id="citizen-phone" name="citizen_phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Subscription Preferences</legend>
+            <p>
+                <label for="region-select">Select Region:</label><br>
+                <select id="region-select" name="region" required>
+                    <option value="">-- Choose a Region --</option>
+                    <option value="north">North Zone</option>
+                    <option value="central">Central Zone</option>
+                    <option value="south">South Zone</option>
+                </select>
+            </p>
+
+            <p>
+                Preferred Alert Language:<br>
+                <input type="radio" id="lang-en" name="language" value="English" checked>
+                <label for="lang-en">English</label>
+                <input type="radio" id="lang-hi" name="language" value="Hindi">
+                <label for="lang-hi">Hindi</label>
+                <input type="radio" id="lang-mr" name="language" value="Marathi">
+                <label for="lang-mr">Marathi</label>
+            </p>
+
+            <p>
+                Alert Types to Receive:<br>
+                <input type="checkbox" id="alert-sms" name="alert_type" value="SMS">
+                <label for="alert-sms">SMS Warning</label>
+                <input type="checkbox" id="alert-email" name="alert_type" value="Email" checked>
+                <label for="alert-email">Daily Email Digest</label>
+                <input type="checkbox" id="alert-emergency" name="alert_type" value="Emergency">
+                <label for="alert-emergency">Severe Heatwave Flash Alert</label>
+            </p>
+        </fieldset>
+        <br>
+        <input type="submit" value="Subscribe to Alerts">
+        <input type="reset" value="Reset Form">
+    </form>
+
+</body>
+</html>

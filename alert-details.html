@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2 style="text-align: center;">Severe Heatwave Alert Bulletin</h2>
+    
+    <div class="card-container">
+        <!-- NORTH ZONE CARD -->
+        <div id="north-zone" class="alert-card" style="border-top: 5px solid #0288d1;">
+            <h3 style="margin-top:0;">North Zone Advisory</h3>
+            <p><strong>Region:</strong> <mark style="background-color: #b3e5fc;">Low Risk</mark></p>
+            <p>The <abbr title="Automatic Weather Station">AWS</abbr> data shows current readings reaching 30<sup>&deg;C</sup>.</p>
+        </div>
+
+        <!-- CENTRAL ZONE CARD -->
+        <div id="central-zone" class="alert-card" style="border-top: 5px solid #d32f2f;">
+            <h3 style="margin-top:0;">Central Zone Advisory</h3>
+            <p><strong>Region:</strong> <mark style="background-color: #ffcdd2;">Very High Risk</mark></p>
+            <p>Current readings show peak temperatures reaching 47<sup>&deg;C</sup>. The <abbr title="India Meteorological Department">IMD</abbr> indicates a <abbr title="Severe Heatwave">SHW</abbr> condition.</p>
+            <p><em>Advisory Theme: Stay indoors during peak hours and stay hydrated.</em></p>
+        </div>
+
+        <!-- SOUTH ZONE CARD -->
+        <div id="south-zone" class="alert-card" style="border-top: 5px solid #388e3c;">
+            <h3 style="margin-top:0;">South Zone Advisory</h3>
+            <p><strong>Region:</strong> <mark style="background-color: #c8e6c9;">High Risk</mark></p>
+            <p>Current readings show temperatures reaching 40<sup>&deg;C</sup> based on real-time <abbr title="Heatwave">HW</abbr> tracking data.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p><small>Disclaimer: Forecast subject to revision based on real-time tracking data.</small></p>
+    </footer>
+</body>
+</html>

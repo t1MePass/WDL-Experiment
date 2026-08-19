@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Heatwave Media & Awareness</h2>
+
+    <!-- Noscript message -->
+    <noscript>
+        <p style="color: red;">
+            <strong>Notice:</strong> JavaScript is currently disabled in your browser. Some dynamic dashboard capabilities may be limited.
+        </p>
+    </noscript>
+
+    <!-- Video Embed -->
+    <section>
+        <h3>Heatwave Safety Awareness Video</h3>
+        <video width="560" height="315" controls>
+            <source src="awareness-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section>
+        <h3>Background Audio Advisory</h3>
+        <audio controls loop>
+            <source src="advisory-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <section>
+        <h3>Live Meteorological Map Embed</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609823277!2d72.74109995709657!3d19.08219783958221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" 
+            width="600" 
+            height="350" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+            Your browser does not support iframes.
+        </iframe>
+    </section>
+
+</body>
+</html>

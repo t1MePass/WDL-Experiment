@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+
+    <h2>Regional Heatwave Hotspot Map</h2>
+    <p>Click on any region on the map image below to view its specific alert bulletin:</p>
+
+    <img src="Hw_map.png" alt="India Heat Risk Index Map" usemap="#heatwaveMap" width="800" style="display: block; margin: 0 auto;">
+
+    <map name="heatwaveMap">
+        <area shape="rect" coords="100,20,500,350" alt="North Zone" href="alert-details.html#north-zone" title="North Zone - Low Severity Advisory">
+        <area shape="rect" coords="50,351,600,600" alt="Central Zone" href="alert-details.html#central-zone" title="Central Zone - Very High Severity Advisory">
+        <area shape="rect" coords="150,601,500,950" alt="South Zone" href="alert-details.html#south-zone" title="South Zone - High Severity Advisory">
+    </map>
+
+</body>
+</html>

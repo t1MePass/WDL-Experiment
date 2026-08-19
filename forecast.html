@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Region-wise Temperature & Forecast Results</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Daily Heatwave Forecast & Station Data</caption>
+        <thead>
+            <tr>
+                <th colspan="4">Forecast Data for Current Monitoring Season</th>
+            </tr>
+            <tr>
+                <th>Region</th>
+                <th>Station</th>
+                <th>Max Temperature (&deg;C)</th>
+                <th>Severity Level</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>North Zone</td>
+                <td>Station A1</td>
+                <td>35</td>
+                <td style="color: green; font-weight: bold;">Low</td>
+            </tr>
+            <tr>
+                <td>Central Zone</td>
+                <td>Station B2</td>
+                <td>47</td>
+                <td style="color: red; font-weight: bold;">Very High</td>
+            </tr>
+            <tr>
+                <td>South Zone</td>
+                <td>Station C3</td>
+                <td>42</td>
+                <td style="color: orange; font-weight: bold;">High</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3"><strong>Total Stations Reporting:</strong></td>
+                <td><strong>3 Active Stations</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

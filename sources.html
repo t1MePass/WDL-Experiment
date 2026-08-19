@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Data Sources & Stakeholder Roles</h2>
+
+    <h3>Forecast & Alert Workflow Steps</h3>
+    <ol>
+        <li>Collect automated telemetry data from remote stations.</li>
+        <li>Run predictive climate algorithms to identify anomalies.</li>
+        <li>Classify regional risk and generate alert bulletins.</li>
+        <li>Broadcast early advisories to public and emergency responders.</li>
+    </ol>
+
+    <h3>Primary Data Sources</h3>
+    <ul>
+        <li>AWS (Automatic Weather Station) sensors</li>
+        <li>IMD national meteorological database</li>
+        <li>Geostationary satellite thermal feeds</li>
+    </ul>
+
+    <h3>Stakeholders & Available Actions</h3>
+    <ul>
+        <li>
+            <strong>Meteorologists</strong>
+            <ul>
+                <li>Calibrate climate simulation models</li>
+                <li>Verify raw sensor telemetry</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Disaster Management Officers</strong>
+            <ul>
+                <li>Deploy water distribution units</li>
+                <li>Issue emergency public curfews</li>
+            </ul>
+        </li>
+        <li>
+            <strong>General Public</strong>
+            <ul>
+                <li>Subscribe to SMS and email alerts</li>
+                <li>Report local extreme heat incidents</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>Technical Terminology Reference</h3>
+    <dl>
+        <dt><strong>AWS</strong></dt>
+        <dd>Automatic Weather Station: Remote automated weather data recording units.</dd>
+
+        <dt><strong>IMD</strong></dt>
+        <dd>India Meteorological Department: National meteorological agency.</dd>
+
+        <dt><strong>HW</strong></dt>
+        <dd>Heatwave: A prolonged period of abnormally high surface temperatures.</dd>
+
+        <dt><strong>SHW</strong></dt>
+        <dd>Severe Heatwave: Extreme condition where departure from normal temperature exceeds danger thresholds.</dd>
+    </dl>
+
+</body>
+</html>

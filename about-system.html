@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>About the Heatwave Intelligence System</h2>
+
+    <div style="background-color: #e3f2fd; padding: 12px; margin-bottom: 15px;">
+        <h3>System Objective</h3>
+        <p>The primary goal is to provide <strong>real-time thermal intelligence</strong> and proactive alerts to <em>minimize heat-related casualties</em> across vulnerable regions.</p>
+    </div>
+
+    <div style="background-color: #fff3e0; padding: 12px; margin-bottom: 15px;">
+        <h3>Data Sources</h3>
+        <p>The system ingests high-frequency sensory information from <b>terrestrial weather stations</b> and <mark>satellite thermal feeds</mark>.</p>
+    </div>
+
+    <div style="background-color: #ffebee; padding: 12px; margin-bottom: 15px;">
+        <h3>Stakeholders</h3>
+        <p>Key stakeholders include <u>disaster management authorities</u>, medical teams, and municipal corporations.</p>
+    </div>
+
+    <section>
+        <h3>Officer's Statement</h3>
+        <blockquote cite="https://mausam.imd.gov.in/">
+            "Early warning systems combined with community action plans are vital to safeguarding public health against anomalous temperature surges."
+            <br>
+            — <strong>Chief Meteorologist & Disaster Management Officer</strong>
+        </blockquote>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Heatwave Intelligence System</title>
+    
+    <!-- Link to the External stylesheet (Task 3) -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TASK 2: INTERNAL CSS FOR NAVIGATION MENU -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: rgb(56, 52, 52);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            flex-wrap: wrap; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: tomato;
+            letter-spacing: 1px;
+        }
+        .nav-link {
+            list-style: none; 
+            display: flex;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-link a {
+            text-decoration: none;
+            color: white; 
+            display: inline-block; 
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .nav-link a:hover {
+            background-color: tomato; 
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="logo">Heatwave Intel System</div>
+        <ul class="nav-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alert-details.html">Alerts</a></li>
+            <li><a href="forecast.html">Forecast</a></li>
+            <li><a href="hotspot-map.html">Map</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="navigation.html">Navigation</a></li>
+            <li><a href="about-system.html">About</a></li>
+            <li><a href="subscribe.html">Subscribe</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <!-- TASK 1: INLINE CSS FOR HEADER, H1, AND P -->
+    <header id="main-header" style="background-color: #fce4ec; padding: 20px; border: 2px solid #d32f2f; text-align: center; border-radius: 8px; margin: 20px auto; max-width: 1200px;">
+        <h1 title="Climate Intelligence for Heatwave Monitoring" style="color: #d32f2f; margin-top: 0;">
+            Heatwave Intelligence System
+        </h1>
+        <p style="text-align: center; color: #555; font-style: italic; margin-bottom: 0;">
+            Your Central Dashboard for Climate Monitoring
+        </p>
+    </header>
+
+    <main id="main-content" class="content-wrapper">
+        <section id="monitoring-info" class="info-section">
+            <h3>Current Monitoring Season: <span id="current-season">Summer 2026</span></h3>
+            <p id="portal-desc">
+                Welcome to the central portal for regional temperature monitoring, vulnerability tracking, and heatwave early warnings.
+            </p>
+        </section>
+        
+        <!-- Task 10: Highlighting / Glowing Effect -->
+        <div class="glowing-offer-box">
+            ACTIVE ALERTS: CHECK FORECAST DASHBOARD
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Heatwave Intelligence Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
